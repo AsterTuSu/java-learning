@@ -1,3 +1,5 @@
+package day1128;
+
 import java.util.Scanner;
 
 public class Test4 {

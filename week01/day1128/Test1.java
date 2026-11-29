@@ -1,3 +1,5 @@
+package day1128;
+
 public class Test1 {
     public static void main(String[] args) {
         //字符串
