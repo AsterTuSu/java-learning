@@ -7,7 +7,6 @@ public class Test1 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        Task1:
         while (true) {
             System.out.println("请输入你的考试成绩");
             int score = scanner.nextInt();
@@ -15,7 +14,7 @@ public class Test1 {
             //对输入的成绩进行判断
             if (score < 0 || score > 100) {
                 System.out.println("请输入正确的成绩");
-                continue Task1;
+                continue ;
             }
 
             //进行分级90、80、70、60、50、0
