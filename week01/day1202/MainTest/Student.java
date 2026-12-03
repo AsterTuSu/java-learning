@@ -38,7 +38,7 @@ public class Student {
 
     public boolean isPass(){
         if(score >= 60){
-            return score >= 60;
+            return true;
         }
         return false;
     }
