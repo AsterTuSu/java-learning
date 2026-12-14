@@ -40,7 +40,5 @@ public class Student {
         this.age = age;
     }
 
-//    public void checkid(ArrayList<Student> list){
-//
-//    }
+
 }
